@@ -1,0 +1,51 @@
+# AI Clip Creator - Requirements
+# Python 3.10+
+
+# Core Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+websockets==12.0
+
+# Video Processing
+opencv-python==4.9.0.80
+opencv-contrib-python==4.9.0.80
+moviepy==1.0.3
+ffmpeg-python==0.2.0
+
+# AI/ML Libraries
+ultralytics==8.1.11  # YOLOv8 для детекции объектов
+torch==2.1.2
+torchvision==0.16.2
+openai==1.10.0  # OpenAI API client
+
+# Audio Processing & Transcription
+stable-ts==2.15.7  # Stable Whisper
+faster-whisper==0.10.0
+webrtcvad==2.0.10  # Voice Activity Detection
+
+# Scene Detection
+scenedetect[opencv]==0.6.3
+
+# YouTube Integration
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.116.0
+yt-dlp==2024.1.1  # YouTube video download
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+aiofiles==23.2.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Development
+pytest==7.4.4
+pytest-asyncio==0.23.3
+black==23.12.1
+ruff==0.1.11
+
+# Optional: для GPU ускорения
+# torch-tensorrt==2.2.0
